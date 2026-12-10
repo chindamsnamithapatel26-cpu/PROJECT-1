@@ -1,0 +1,21 @@
+Three cloud services 
+1.aws
+2.azure
+3.gcp
+sdlc 
+history of sdlc
+linux cloud 
+stand alone to containers
+different cloud services
+jira
+jar,war
+iac
+ansible
+chef
+ec2
+teraform 
+git
+observability
+grafana pronethus
+genkins
+

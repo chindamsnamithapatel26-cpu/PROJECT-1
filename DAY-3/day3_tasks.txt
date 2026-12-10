@@ -1,0 +1,6 @@
+we have some explanation on how aws works 
+we have learnt how linux commands works
+how to work on those commands 
+how to create files and all 
+given some task to be done
+the task was we need to create the files and type what the topics and tasks we have thought and performed in this workshop
